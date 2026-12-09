@@ -16,3 +16,15 @@ Soal ada di `Lembar Hands-on P11.pdf`. Setelah setiap tingkat, tukar laptop deng
 Aktifkan venv, jalankan `pip install -r requirements.txt` di `starter/`, lalu `fastapi dev main.py`. Uji setiap endpoint di `http://localhost:8000/docs`. Data disimpan di list Python dan hilang saat server dimatikan; P12 menggantinya dengan PostgreSQL.
 
 Solusi rujukan (`solusi/`) dan kunci (`kunci/`) dipegang pengajar dan tidak ikut di repo.
+
+## Jawaban
+
+Nama: Irfan Ramadhan
+NIM: 124140159
+
+![](screenshots/4.png)
+![](screenshots/6.png)
+![](screenshots/7.png)
+![](screenshots/8.png)
+![](screenshots/9.png)
+![](screenshots/13.png)
